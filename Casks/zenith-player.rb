@@ -1,6 +1,6 @@
 cask "zenith-player" do
-  version "5.0.1"
-  sha256 "915a2a7ac2d4a08fa018ebbc718ae5d86f723d4313ac82224fd92a0b14184ebb"
+  version "5.0.2"
+  sha256 "cf15b1bae63e03ede9cf54bfacbde255c17d4c30d2d6e6a60836114568c43e82"
 
   url "https://github.com/tonieninja/zenith-player/releases/download/v#{version}/Zenith_#{version}_universal.dmg"
   name "Zenith Player"
