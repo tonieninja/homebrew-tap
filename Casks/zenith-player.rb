@@ -1,10 +1,10 @@
 cask "zenith-player" do
-  version "5.0.2"
-  sha256 "cf15b1bae63e03ede9cf54bfacbde255c17d4c30d2d6e6a60836114568c43e82"
+  version "5.1.0"
+  sha256 "7b01e98df0a73f24168e30d988b897ccc9d63512d51887f0ce621fe8fc73915c"
 
   url "https://github.com/tonieninja/zenith-player/releases/download/v#{version}/Zenith_#{version}_universal.dmg"
   name "Zenith Player"
-  desc "Music player with synced lyrics, crossfade and plugins"
+  desc "Player for YouTube Music with synced lyrics, crossfade and plugins"
   homepage "https://github.com/tonieninja/zenith-player"
 
   livecheck do
